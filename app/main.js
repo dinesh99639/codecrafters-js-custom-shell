@@ -11,5 +11,7 @@ rl.prompt();
 
 rl.on('line', (command) => {
   // The command variable contains the user's input
-  console.log(`${command}: command not found`)
+  console.log(`${command}: command not found`);
+
+  rl.prompt();
 });
