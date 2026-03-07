@@ -12,6 +12,7 @@ rl.prompt();
 rl.on('line', (command) => {
   if (command === "exit") {
     rl.close();
+    return;
   }
 
   // The command variable contains the user's input
