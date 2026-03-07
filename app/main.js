@@ -15,8 +15,12 @@ rl.on('line', (command) => {
     return;
   }
 
-  // The command variable contains the user's input
-  console.log(`${command}: command not found`);
+  if (command.trim().startsWith("echo")) {
+    console.log(command.slice(5));
+  }
+  else {
+    console.log(`${command}: command not found`);
+  }
 
   rl.prompt();
 });
